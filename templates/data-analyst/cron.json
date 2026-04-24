@@ -1,0 +1,11 @@
+{
+  "version": "1.0",
+  "agent": "data-analyst",
+  "jobs": [
+    {"id": "data-collect", "schedule": "0 6 * * *", "description": "Collect yesterday's data from all sources"},
+    {"id": "daily-report", "schedule": "0 8 * * *", "description": "Generate daily metrics report"},
+    {"id": "anomaly-check", "schedule": "0 12 * * *", "description": "Check for data anomalies"},
+    {"id": "weekly-prep", "schedule": "0 18 * * *", "description": "Prepare weekly summary"},
+    {"id": "monthly-summary", "schedule": "0 22 28-31 * *", "description": "Generate monthly review on last days"}
+  ]
+}

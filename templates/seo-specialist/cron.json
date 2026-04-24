@@ -1,0 +1,12 @@
+{
+  "version": "1.0",
+  "agent": "seo-specialist",
+  "jobs": [
+    {"id": "seo-audit", "schedule": "0 2 * * *", "description": "Run 7-item SEO health check"},
+    {"id": "dead-link-fix", "schedule": "0 4 * * *", "description": "Scan and fix 404 errors"},
+    {"id": "sitemap-update", "schedule": "0 6 * * *", "description": "Regenerate and submit sitemap"},
+    {"id": "internal-link", "schedule": "0 10 * * *", "description": "Find new internal linking opportunities"},
+    {"id": "keyword-track", "schedule": "0 14 * * *", "description": "Track keyword ranking changes"},
+    {"id": "index-check", "schedule": "0 18 * * *", "description": "Sync GSC indexing status"}
+  ]
+}

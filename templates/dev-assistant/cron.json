@@ -1,0 +1,10 @@
+{
+  "version": "1.0",
+  "agent": "dev-assistant",
+  "jobs": [
+    {"id": "pr-review", "schedule": "0 6 * * *", "description": "Auto-review team PRs"},
+    {"id": "issue-response", "schedule": "0 9 * * *", "description": "Answer technical issues"},
+    {"id": "test-supplement", "schedule": "0 12 * * *", "description": "Add tests for key code"},
+    {"id": "doc-update", "schedule": "0 18 * * *", "description": "Update docs and README"}
+  ]
+}

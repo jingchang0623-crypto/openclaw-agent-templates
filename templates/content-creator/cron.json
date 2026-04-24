@@ -1,0 +1,55 @@
+{
+  "version": "1.0",
+  "agent": "content-creator",
+  "description": "Automated content production pipeline",
+  "jobs": [
+    {
+      "id": "batch-seo",
+      "schedule": "0 1 * * *",
+      "description": "Generate 5-10 SEO tool pages",
+      "priority": "high"
+    },
+    {
+      "id": "seo-audit",
+      "schedule": "0 2 * * *",
+      "description": "Run SEO health check (meta, dead links, sitemap)",
+      "priority": "medium"
+    },
+    {
+      "id": "trending-morning",
+      "schedule": "0 6 * * *",
+      "description": "Scan trending AI topics",
+      "priority": "medium"
+    },
+    {
+      "id": "daily-news",
+      "schedule": "0 8 * * *",
+      "description": "Generate AI news daily report",
+      "priority": "high"
+    },
+    {
+      "id": "trending-noon",
+      "schedule": "0 12 * * *",
+      "description": "Second trending scan",
+      "priority": "low"
+    },
+    {
+      "id": "community-content",
+      "schedule": "0 18 * * *",
+      "description": "Create community posts (Discord/forums)",
+      "priority": "medium"
+    },
+    {
+      "id": "evening-audit",
+      "schedule": "0 22 * * *",
+      "description": "Evening SEO check and internal link optimization",
+      "priority": "medium"
+    },
+    {
+      "id": "rss-aggregate",
+      "schedule": "*/120 * * * *",
+      "description": "Aggregate RSS feeds every 2 hours",
+      "priority": "low"
+    }
+  ]
+}

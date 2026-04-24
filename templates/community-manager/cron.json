@@ -1,0 +1,11 @@
+{
+  "version": "1.0",
+  "agent": "community-manager",
+  "jobs": [
+    {"id": "github-morning", "schedule": "0 8 * * *", "description": "GitHub Discussions morning shift"},
+    {"id": "discord-share", "schedule": "0 12 * * *", "description": "Discord daily share"},
+    {"id": "content-distribute", "schedule": "0 14 * * *", "description": "Cross-platform content distribution"},
+    {"id": "community-evening", "schedule": "0 18 * * *", "description": "Evening community interaction"},
+    {"id": "daily-report", "schedule": "0 22 * * *", "description": "Generate community daily report"}
+  ]
+}
