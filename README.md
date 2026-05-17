@@ -33,6 +33,7 @@ openclaw gateway restart
 | [**community-manager**](templates/community-manager/) | Cross-platform community ops with GitHub Discussions, Discord, and social engagement | Community builders, OSS maintainers |
 | [**seo-specialist**](templates/seo-specialist/) | SEO audit automation, sitemap management, dead link detection, and keyword optimization | Website owners, content marketers |
 | [**data-analyst**](templates/data-analyst/) | Data pipeline automation, report generation, trend analysis, and visualization | Data teams, business analysts |
+| [**x-twitter-ops**](templates/x-twitter-ops/) | X/Twitter search, replies, follower export, monitors, webhooks, giveaway prep, and approved posting with TweetClaw | Product marketers, founders, community teams |
 
 ---
 
@@ -55,7 +56,7 @@ template-name/
 
 ## 🎨 content-creator (Detailed)
 
-Our most popular template — powers [妙趣AI](https://miaoquai.com) in production.
+Our most popular template - powers [妙趣AI](https://miaoquai.com) in production.
 
 ### Features
 - **Dual-tone writing style**: Combines humor with professional content
@@ -100,11 +101,11 @@ Edit `AGENTS.md` to set up daily routines:
 Edit `TOOLS.md` to configure external tools:
 ```markdown
 ### GitHub
-- Token: ghp_xxxx
+- Credential: store in your runtime environment or secret manager
 - Repos: [my-repo]
 
 ### Discord
-- Bot Token: xxxx
+- Credential: store in your runtime environment or secret manager
 - Channel ID: xxxx
 ```
 
@@ -114,7 +115,7 @@ Edit `TOOLS.md` to configure external tools:
 
 These templates are battle-tested in production:
 
-- **content-creator** powers [miaoquai.com](https://miaoquai.com) — 1217+ indexed pages, daily news, trending tools
+- **content-creator** powers [miaoquai.com](https://miaoquai.com) - 1217+ indexed pages, daily news, trending tools
 - **community-manager** handles GitHub Discussions (70+ comments, 20 topics) and Discord auto-posting
 - **seo-specialist** maintains 8-phase internal link optimization across 6000+ pages
 
@@ -135,7 +136,7 @@ Got a template idea? PRs welcome!
 
 ![Stars](https://img.shields.io/github/stars/jingchang0623-crypto/openclaw-agent-templates)
 ![License](https://img.shields.io/github/license/jingchang0623-crypto/openclaw-agent-templates)
-![Templates](https://img.shields.io/badge/templates-5-blue)
+![Templates](https://img.shields.io/badge/templates-6-blue)
 
 ---
 
@@ -144,7 +145,7 @@ Got a template idea? PRs welcome!
 | Tool | Description |
 |------|-------------|
 | [openclaw-opc-orchestrator](https://github.com/jingchang0623-crypto/openclaw-opc-orchestrator) | Multi-agent orchestration for One-Person Companies |
-| [openclaw-trending-tracker](https://github.com/jingchang0623-crypto/openclaw-trending-tracker) | GitHub Trending analytics |
+| [miaoquai-openclaw-tools](https://github.com/jingchang0623-crypto/miaoquai-openclaw-tools) | GitHub Trending analytics |
 | [openclaw-skills-analyzer](https://github.com/jingchang0623-crypto/openclaw-skills-analyzer) | Skills ecosystem analyzer |
 | [openclaw-skill-health-checker](https://github.com/jingchang0623-crypto/openclaw-skill-health-checker) | Skill health monitoring |
 | [openclaw-seo-reporter](https://github.com/jingchang0623-crypto/openclaw-seo-reporter) | SEO audit automation |
