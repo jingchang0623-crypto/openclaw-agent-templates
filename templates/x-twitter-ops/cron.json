@@ -1,0 +1,37 @@
+{
+  "version": "1.0",
+  "agent": "x-twitter-ops",
+  "description": "X/Twitter research, monitoring, reply review, and daily reporting with TweetClaw",
+  "jobs": [
+    {
+      "id": "morning-keyword-scan",
+      "schedule": "30 8 * * *",
+      "description": "Search brand, launch, and competitor terms",
+      "priority": "high"
+    },
+    {
+      "id": "reply-review",
+      "schedule": "30 12 * * *",
+      "description": "Review tweet replies for support questions and risks",
+      "priority": "medium"
+    },
+    {
+      "id": "audience-check",
+      "schedule": "0 16 * * *",
+      "description": "Summarize approved follower export or user lookup findings",
+      "priority": "medium"
+    },
+    {
+      "id": "draft-queue",
+      "schedule": "0 18 * * *",
+      "description": "Prepare posts and replies for human approval",
+      "priority": "medium"
+    },
+    {
+      "id": "daily-x-report",
+      "schedule": "0 21 * * *",
+      "description": "Send daily X/Twitter themes, links, and action items",
+      "priority": "high"
+    }
+  ]
+}
